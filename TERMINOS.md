@@ -46,7 +46,7 @@ Las versiones nuevas pueden cambiar funciones. Las actualizaciones se publican p
 
 El software y su documentación pertenecen a su autor. Los datos y documentos generados pertenecen al usuario.
 
-**Licencia de uso.** El autor concede al docente una licencia **personal, no exclusiva, no transferible y revocable** para instalar y usar la aplicación en sus propios equipos, con el único fin de llevar el registro escolar de sus grupos.
+**Licencia de uso.** El autor concede al docente una licencia **personal, no exclusiva, no transferible y revocable** para instalar y usar la aplicación en sus propios dispositivos, con el único fin de llevar el registro escolar de sus grupos.
 
 **Restricciones.** No se permite: (a) vender, alquilar, ceder o distribuir la aplicación ni sus licencias; (b) modificarla, descompilarla u obtener su código fuente por ingeniería inversa, salvo en lo que la ley permita expresamente; (c) usarla para crear un producto competidor; ni (d) suprimir los avisos de autor que incorpora. Todos los derechos no concedidos expresamente quedan reservados al autor.
 

@@ -39,7 +39,7 @@ En la aplicación *Agenda Escolar* se guardan los datos que el docente captura o
 
 ## Dónde se guardan
 
-1. En el equipo del docente (computadora o teléfono), en una base de datos local.
+1. En el teléfono del docente, en una base de datos local.
 2. De forma opcional, en una copia cifrada con contraseña en la cuenta de **Google Drive del propio docente**.
 
 No existe servidor del desarrollador: la información no se envía a **JesPezz** ni a ninguna otra persona.
